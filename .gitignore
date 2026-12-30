@@ -1,10 +1,2 @@
 # Build output
 *.exe
-*.out
-*.app
-*.o
-*.obj
-*.ilk
-*.pdb
-
-
